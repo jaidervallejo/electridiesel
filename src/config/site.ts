@@ -6,7 +6,7 @@ import type { NavLink, SocialLink } from '../types';
 
 export const site = {
 	/** Dominio definitivo. Actualízalo también en astro.config.mjs (`site`) y en public/robots.txt. */
-	url: 'https://jaidervallejo.github.io/electridiesel/',
+	url: 'https://electridiesel.com/',
 	lang: 'es',
 	locale: 'es_CO',
 	name: 'ELECTRIDIESEL',
