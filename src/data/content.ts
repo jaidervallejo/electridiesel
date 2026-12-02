@@ -20,8 +20,8 @@ export const hero = {
 };
 
 export const slogan = {
-	text: 'Calidad y confianza en cada repuesto',
-	highlight: ' para que tu motor nunca se detenga.',
+	text: 'Ofrecemos repuestos y servicios especializados para ayudarte a',
+	highlight: ' mantener tu motor diésel en el mejor rendimiento.',
 };
 
 export const aboutSection = {

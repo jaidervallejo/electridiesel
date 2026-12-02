@@ -20,8 +20,14 @@ const brandMessage = fillTemplate(whatsapp.messages.brand, { brand: brand.name }
 <dialog id={dialogId} class="brand-dialog" aria-labelledby={titleId} aria-describedby={descId} data-dialog>
 	<div class="brand-dialog__panel">
 		<header class="brand-dialog__header">
-			<span class="brand-dialog__badge" aria-hidden="true">
-				<Icon name={brand.icon} size={26} />
+			<span class:list={['brand-dialog__badge', brand.image && 'brand-dialog__badge--logo']} aria-hidden="true">
+				{
+					brand.image ? (
+						<SmartImage {...brand.image} alt="" class="brand-dialog__logo" />
+					) : (
+						<Icon name={brand.icon} size={26} />
+					)
+				}
 			</span>
 			<div class="brand-dialog__heading">
 				<p class="brand-dialog__eyebrow">Repuestos de la marca</p>
@@ -132,6 +138,18 @@ const brandMessage = fillTemplate(whatsapp.messages.brand, { brand: brand.name }
 		background: var(--color-yellow);
 		color: var(--color-black);
 		flex-shrink: 0;
+	}
+
+	.brand-dialog__badge--logo {
+		width: 72px;
+		padding: 4px;
+		background: var(--color-white);
+	}
+
+	.brand-dialog__badge--logo :global(.brand-dialog__logo) {
+		width: 100%;
+		height: 100%;
+		object-fit: contain;
 	}
 
 	.brand-dialog__heading {

@@ -38,6 +38,8 @@ export interface Brand {
 	summary: string;
 	icon: IconName;
 	image?: ImageData;
+	/** `contain` para logos (fondo blanco, sin recorte); `cover` para fotos (llenan la tarjeta). */
+	imageFit?: 'cover' | 'contain';
 	products: Product[];
 }
 

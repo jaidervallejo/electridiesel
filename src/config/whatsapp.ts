@@ -4,7 +4,7 @@
  * solo dígitos, sin "+", espacios ni guiones. Ej.: 573001234567
  */
 export const whatsapp = {
-	phone: '570000000000',
+	phone: '573003035004 ',
 	messages: {
 		general: 'Hola, quiero solicitar una cotización de repuestos para motor diésel.',
 		floating: 'Hola, me gustaría recibir información sobre sus repuestos y servicios.',
